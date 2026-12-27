@@ -107,7 +107,7 @@ This MIT starter covers canonical UUID validation, transaction-local `set_config
   - `src/tenant-tx.mjs`: startup `verifyAppRole` check (`!rolsuper && !rolbypassrls`), PgBouncer transaction-mode helper, and `withAuditedAdminTx` (committed `audit_events` row followed by separate `READ ONLY` role-switched tx).
   - `src/ai-app-guard.mjs`: Route Handler and Server Action wrapper with Origin/Host CSRF validation, injectable rate-limit hook, and sanitized fail-closed error envelopes.
   - Append-only `002_audit_events_rls.sql` migration, vulnerable and hardened fixtures, GitHub Actions CI workflow, production runbook, and single-team commercial license.
-  - **Get the Pro Kit ($59 launch on Polar.sh):** `[INSERT_POLAR_CHECKOUT_URL]`
+  - **Get the Pro Kit ($59 launch on Polar.sh):** https://buy.polar.sh/polar_cl_WXrhNf1pCXVZ5xKyb8xGBwRk7QJyYmmb1PaVS42pZur
 - **Fixed-scope 48-hour AI-App & Postgres RLS Rescue Sprint ($500-$750)** if you already have a live SaaS or AI-built app leaking tenant rows or running slow queries and want a senior backend engineer to ship the PR directly: https://adyan.admos.id/en/rescue/
 
 ## License
