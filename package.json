@@ -1,0 +1,48 @@
+{
+  "name": "nextjs-pg-rls-guard",
+  "version": "1.0.0",
+  "description": "Fail-closed Next.js App Router + plain PostgreSQL 16 RLS helper with zero external runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "M Adyan Rohutomo <madyanr@gmail.com>",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./tenant": {
+      "types": "./src/tenant.d.ts",
+      "import": "./src/tenant.mjs"
+    },
+    "./guard": {
+      "types": "./src/guard.d.ts",
+      "import": "./src/guard.mjs"
+    },
+    "./next-middleware": {
+      "types": "./src/next-middleware.d.ts",
+      "import": "./src/next-middleware.mjs"
+    }
+  },
+  "files": [
+    "src",
+    "migrations",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude='test/**'"
+  },
+  "keywords": [
+    "nextjs",
+    "postgresql",
+    "rls",
+    "row-level-security",
+    "multi-tenant",
+    "pgbouncer",
+    "security"
+  ]
+}
